@@ -21,5 +21,5 @@ core banking integrations, and high-throughput microservices.
 Open to remote contract and permanent roles in UK, EU, and international fintech.
 
 📧 wasiuabiola.dev@gmail.com
-🌐 wasiuabiola.dev
+🌐 [wasiuabiola.dev](https://wasiuabiola.dev/)
 💼 linkedin.com/in/wasiu-abiola
