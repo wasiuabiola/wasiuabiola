@@ -22,4 +22,4 @@ Open to remote contract and permanent roles in UK, EU, and international fintech
 
 📧 wasiuabiola.dev@gmail.com
 🌐 [wasiuabiola.dev](https://wasiuabiola.dev/)
-💼 linkedin.com/in/wasiu-abiola
+💼 [linkedin.com/in/wasiu-abiola](https://www.linkedin.com/in/wasiu-abiola/)
